@@ -147,10 +147,6 @@
     <div class="periodical">
       {{ periodical | strip }}
     </div>
-    <div class="periodical">
-      {{ entry.note | strip }}
-    </div>
-
     <!-- Links/Buttons -->
     <div class="links">
       {% if entry.abstract %}
@@ -249,6 +245,12 @@
           {% endif %}
         </div>
       {% endif %}
+    {% endif %}
+
+    {% if entry.note %}
+      <div class="periodical publication-note">
+        {{ entry.note | strip }}
+      </div>
     {% endif %}
 
     {% if entry.abstract %}
