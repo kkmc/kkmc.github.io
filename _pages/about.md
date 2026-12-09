@@ -30,7 +30,7 @@ Before Berkeley, I received my B.Sc. in Combined Honors Computer Science and Mat
 
 - Runtime monitoring and control of LLM agents, including SMT-based guardrails and outcome estimation.
 - Training and evaluating LLM coding agents, including building executable environments for reinforcement learning and long-horizon evaluation.
-- Formal methods and automated reasoning for safety-critical systems.
+- Formal methods and automated reasoning for secure and reliable programs and systems.
 
 ## Selected publications {#selected-publications}
 
