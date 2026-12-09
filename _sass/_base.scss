@@ -813,6 +813,13 @@ footer.sticky-bottom {
   }
 }
 
+@media (min-width: 576px) {
+  .selected-publications .publication-content {
+    flex: 0 0 75%;
+    max-width: 75%;
+  }
+}
+
 // Rouge Color Customization
 figure.highlight {
   margin: 0 0 1rem;
